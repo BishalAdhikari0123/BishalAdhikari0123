@@ -1,10 +1,29 @@
-## Hi there, welcome 👋
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=BishalAdhikari0123&show_icons=true&theme=dark)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=BishalAdhikari0123&layout=compact&theme=dark)
-![Trophies](https://github-profile-trophy.vercel.app/?username=BishalAdhikari0123&theme=radical)
-![GitHub Streak](https://streak-stats.demolab.com/?user=BishalAdhikari0123&theme=dark&hide_border=true)
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=BishalAdhikari0123&theme=react-dark)
 
+## Hi there, welcome 👋
+
+### 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=BishalAdhikari0123&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
+
+### 💻 Most Used Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=BishalAdhikari0123&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
+
+### 🏆 GitHub Trophies
+
+![Trophies](https://github-profile-trophy.vercel.app/?username=BishalAdhikari0123&theme=tokyonight&no-frame=true&no-bg=true&column=7)
+
+### 🔥 Contribution Streak
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=BishalAdhikari0123&theme=tokyonight&hide_border=true)
+
+### 📈 Contribution Activity
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=BishalAdhikari0123&theme=tokyo-night&hide_border=true&area=true)
+
+---
+
+<!-- Profile README -->
 
 
 <!--
